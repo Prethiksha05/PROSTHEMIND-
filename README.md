@@ -58,8 +58,8 @@ hypernova-main/
 ### 1. Clone or extract the project
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd hypernova-main
+git clone https://github.com/Prethiksha05/PROSTHEMIND-.git
+cd PROSTHEMIND-
 ```
 
 Or extract the downloaded ZIP and open a terminal in the `hypernova-main` folder.
